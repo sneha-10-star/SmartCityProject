@@ -1,0 +1,10 @@
+City,Year,Average_AQI,Registered_Vehicles_Lakhs,Tree_Cover_Percentage
+Mumbai,2024,110,38.5,12.5
+Mumbai,2025,115,40.2,12.3
+Mumbai,2026,120,42.0,12.1
+Delhi,2024,280,112.0,20.1
+Delhi,2025,295,121.0,19.8
+Delhi,2026,310,130.0,19.5
+Bengaluru,2024,75,82.0,8.5
+Bengaluru,2025,80,88.5,8.2
+Bengaluru,2026,85,95.0,8.1
